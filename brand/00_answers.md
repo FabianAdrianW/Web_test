@@ -23,9 +23,10 @@ Status: `fakt` / `hipoteza` / `brak`. Źródła S/B/E/D jak w `01_intake.md`.
 | 17 | Zdjęcia | AI-generowane fikcyjne sceny (Google Flow) + ewentualnie realizacje klienta | fakt (proces) | D |
 | 18 | Forma zwracania się | „Ty” na stronie (lokalnie, ciepło); w ofercie dla firm też Ty | hipoteza | D |
 | 19 | Hasło | brak, tworzymy w etapie 2; efekt: wracasz do domu, w którym nic nie musisz robić | hipoteza | D |
-| 19a | Archetyp | główny **Opiekun** (troska o dom, zaufanie, „Pani Yulia”), wspierający **Twórca** (detal, piekarnik jak nowy, własny sprzęt); nie: Władca, Błazen | hipoteza | S: opinie, B: mapa archetypów |
+| 19a | Archetyp (zaakceptowany) | główny **Opiekun** (troska o dom, zaufanie, „Pani Yulia”), wspierający **Twórca** (detal, piekarnik jak nowy, własny sprzęt); nie: Władca, Błazen | fakt | S: opinie, B: mapa archetypów |
 | 20 | Gdzie marka żyje | strona, Google Maps, FB/IG, wizytówki, ewentualnie oklejenie auta | hipoteza | D |
-| — | Tryb zamówień | brak — pytanie do Fabiana | brak | — |
-| — | Domena | brak | brak | — |
-| — | Zakazy klienta | brak | brak | — |
+| — | Tryb zamówień | wycena | fakt | S: Fabian |
+| — | Domena | na razie podgląd (GitHub Pages / pages.dev) | fakt | S: Fabian |
+| — | Zakazy klienta | nieznane | brak | S: Fabian („nie wiem”) |
+| — | Języki strony | PL + UA + EN | fakt | S: Fabian |
 | — | NIP | brak | brak | — |
