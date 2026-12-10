@@ -29,6 +29,7 @@
 - Języki: PL (domyślny), UA, EN — trzy wersje strony (`/`, `/ua/`, `/en/`), hreflang
 
 ## Decyzje (log)
+- 2026-12-10 [5] v2 „Zawieszki” odrzucona (kicz: tła, zawieszki, przejścia, hero zasłania napis). v3 „warstwy”: arkusze sticky, indeks usług z podglądem, płaskie tła. Szczegóły: DESIGN.md.
 - 2026-12-10 [4] Fabian odrzucił v1 („wygląda jak szablon”). Przebudowa wg generator-wizytowek: kombinacja A „Zawieszki na klamce” (rekomendowana). Szczegóły: DESIGN.md.
 - 2026-12-10 [5] Trzy wersje językowe PL/UA/EN z jednego generatora (`tools/build_site.py`, teksty `design/copy.json`).
 - 2026-12-10 [3] Flow: projekt „gru 10 - 16:08”, Nano Banana 3, 2K, 15 slotów × 2 warianty; wybrano 15, pobrane za zgodą Fabiana. Sceny ilustracyjne. Wideo hero pominięte (D).

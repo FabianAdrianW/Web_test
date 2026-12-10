@@ -30,9 +30,9 @@ with sync_playwright() as p:
         if tag == 'd':
             pg.wait_for_timeout(300)
         pg.screenshot(path=str(out / f'{tag}-03-offer.png'))
-        pg.locator('[data-offer]').first.click(); pg.wait_for_timeout(900)
+        pg.locator('.svc summary').first.click(); pg.wait_for_timeout(900)
         pg.screenshot(path=str(out / f'{tag}-04-drawer.png'))
-        pg.keyboard.press('Escape'); pg.wait_for_timeout(600)
+        pg.wait_for_timeout(200)
         if tag == 'm':
             pg.evaluate('scrollTo(0,0)'); pg.wait_for_timeout(500)
             pg.locator('.burger').click(); pg.wait_for_timeout(700)

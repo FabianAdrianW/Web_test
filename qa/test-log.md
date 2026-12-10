@@ -30,3 +30,7 @@
 ## Etap 5 — 2026-12-10
 - Zadziałało: statyczny HTML/CSS/JS, fonty self-hosted z cyrylicą, AVIF/WebP srcset, JSON-LD, sitemap z hreflang, `_headers`/`_redirects` pod Cloudflare, workflow GitHub Pages.
 - Zacięło się: body overflow przez element na `offset-path` (ściereczka) i obróconą taśmę → `html{overflow-x:clip}` + wrapper z `overflow:clip`; `[hidden]` nadpisywany przez `.btn{display}` → globalne `[hidden]{display:none!important}`; nagłówek UA (cyrylica w Literata szersza) łamał słowo → osobny rozmiar dla `lang=uk`.
+
+## Etap 5, v3 — 2026-12-10
+- Fabian odrzucił dosłowne motywy branżowe (zawieszki, tekstury, kształtne przejścia) jako kicz. Wniosek do skilla: „łamanie schematów” robić kompozycją, ruchem przewijania i typografią, nie rekwizytami; pokazywać 1 kierunek z miniaturą zamiast tabeli 3 kombinacji.
+- Arkusze sticky: wysoki arkusz potrzebuje `top = 100svh − wysokość` (JS + ResizeObserver); IntersectionObserver nie działa do sticky bara (hero zostaje „widoczne” pod arkuszami) → liczyć z pozycji scrolla. Zrzut full-page nic nie pokazuje przy sticky → `tools/scrollshots.py` (zrzuty viewportu co N px).

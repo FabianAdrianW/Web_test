@@ -70,14 +70,17 @@ export function initNav() {
     });
   }
 
-  // sticky bar: po hero, ukryty przy CTA końcowym
+  // sticky bar: po przewinięciu poza CTA hero, ukryty przy ciemnym arkuszu kontaktu (arkusze są sticky, więc liczymy z pozycji scrolla)
   const bar = document.querySelector('.sticky');
-  const hero = document.querySelector('.hero');
-  const closeSec = document.querySelector('.close');
-  if (bar && hero) {
-    let heroOut = false, closeIn = false;
-    const set = () => bar.classList.toggle('is-on', heroOut && !closeIn);
-    new IntersectionObserver(([e]) => { heroOut = !e.isIntersecting; set(); }).observe(hero);
-    if (closeSec) new IntersectionObserver(([e]) => { closeIn = e.isIntersecting; set(); }).observe(closeSec);
+  const ctas = document.querySelector('.hero3__ctas');
+  const closeSec = document.querySelector('.close3');
+  if (bar && ctas) {
+    const limit = () => ctas.offsetTop + ctas.offsetHeight + (ctas.offsetParent ? ctas.offsetParent.offsetTop : 0);
+    const set = () => {
+      const past = scrollY > limit();
+      const atClose = closeSec && closeSec.getBoundingClientRect().top < innerHeight * 0.85;
+      bar.classList.toggle('is-on', past && !atClose);
+    };
+    addEventListener('scroll', set, { passive: true }); set();
   }
 }

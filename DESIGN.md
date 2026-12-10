@@ -13,23 +13,19 @@ strona-premium (router), chrome-browser, brand-book, humanizer, design-taste-fro
 5. Cennik firmy z FB (od 120 zł) → cena na zawieszce przy zdjęciu w hero.
 6. Własny sprzęt → taśma ściereczki przecinająca sekcje.
 
-## Kombinacja (A „Zawieszki na klamce”, wybór Fabiana: rekomendowana)
+## Kierunek v3 „warstwy” (2026-12-10, po odrzuceniu v2 „Zawieszki” jako kiczu)
+Fabian: elementy mają wyglądać jak dopracowane przez profesjonalnego designera, przejścia estetyczne, strona nie statyczna. Wybrana rekomendacja „warstwy”.
 | Oś | Wybór |
 |---|---|
-| Układ | obiekty z domeny: zawieszki na klamkach + jedna historia wizyty |
-| Typografia | szeryf redakcyjny Literata 600 + Onest |
-| Kolor | z logo: niebo #42A7F5, słońce #F5D24A; tekst granat #14263A, akcja #1B5E9E, tło len #F7F5F0 |
-| Hero | zdjęcie z gigantycznym nagłówkiem + przecierana szyba |
-| Sygnatura | żółta ściereczka raz przeciera zaparowaną szybę w hero; zawieszki z ceną |
-Złamana konwencja branży: oferta nie jest siatką kart z ikonami, tylko zawieszkami „proszę posprzątać” o różnych szerokościach i obrotach.
+| Układ | arkusze sekcji nasuwające się przy przewijaniu (sticky stacking, zaokrąglone górne rogi, miękki cień); każda sekcja z własnym wcięciem |
+| Typografia | Literata 600 (duże nagłówki, ciasny tracking) + Onest |
+| Kolor | płaskie arkusze: jasny len → biel → bardzo jasny błękit → granat kontaktu; akcja #1B5E9E, akcent żółty z logo tylko w cienkich liniach i gwiazdkach |
+| Hero | nagłówek w całości nad zdjęciem (bez nachodzenia), szerokie zdjęcie 21:9 wysunięte do prawej krawędzi, chip „5,0 w Google” w stylu matowego szkła |
+| Sygnatura | indeks usług: duże wiersze z ceną, zdjęcie usługi płynie przy kursorze, rozwinięcie szczegółów w wierszu |
+Złamana konwencja: oferta jako indeks (lista z ceną i podglądem), nie siatka kart.
 
-## Łamanie schematów (test 5.10)
-- Każda sekcja ma własne wcięcia (hero 9vw, oferta 14vw/6vw, proces spad lewy, o nas spad prawy, opinie 20vw, FAQ 7vw, CTA 12vw).
-- Nakładanie: zawieszka z ceną zwisa z hero na ofertę; oferta wchodzi na hero (-2,5rem) dachem; proces wchodzi na ofertę falą (-3,5rem); taśma ściereczki przecina granicę proces/o nas; karta „Yuliia i jej ekipa” wisi poniżej zdjęcia.
-- Kształtne przejścia (3): dach (clip-path), fala przetarcia (mask SVG), ząbki ściereczki (mask SVG).
-- Skala: gigantyczny kontur domu z logo przycięty prawą krawędzią w ofercie; nagłówek hero do 6,1rem.
-- Grafiki tła (≥3): len proceduralny (oferta), smugi światła z okna (proces), linie rzutu mieszkania (o nas), ciemny len (CTA). Wszystkie proceduralne/SVG, abstrakcyjne.
-- Ruch: jedna scena na starcie (przecieranie szyby 1,7 s). Bez wjeżdżania sekcji. Hover tylko na przyciskach.
+Ruch (wszystko sterowane scrollem, wyłączane przy reduced-motion): arkusz pod spodem lekko się pomniejsza i przygasa (`animation-timeline: view()`), zdjęcie hero osiada ze skali 1,07, linia postępu kroków wypełnia się. Hover: podgląd zdjęcia w ofercie, przyciski (magnes, wypełnienie).
+Usunięte z v2: tekstury lnu, zawieszki, kontur domu, przejścia dach/fala/ząbki, taśma, efekt szyby.
 
 ## Tokeny
 Z `brand/brandbook.config.json` → `site/assets/css/tokens.css` (jasny + ciemny). Radius 3px, zawieszki 2,2rem u góry.

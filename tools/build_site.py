@@ -136,103 +136,82 @@ def jsonld(t):
 
 def home(k):
     t = C[k]; t['_k'] = k; pre = '' if not t['path'] else '../'
-    h = t['hero']; of = t['offer']; x = t['x']
-    tick = '<svg viewBox="0 0 60 20" aria-hidden="true"><path d="M2 18 30 3l28 15" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
-    hangers = ''
-    for i, o in enumerate(OFFER):
+    h = t['hero']; of = t['offer']; x = t['x']; rv = t['reviews']
+    def pr(o):
         it = of['items'][o['id']]
-        pr = f"<small>{e(of['from'])}</small>{o['price']}<small>{e(it['unit'])}</small>" if o['price'] else f"<small>{e(it['unit'])}</small>"
-        hangers += f"""<div class="hw"><span class="knob" aria-hidden="true"></span><article class="hanger" aria-labelledby="hg-{o['id']}">
-   <h3 id="hg-{o['id']}">{e(it['name'])}</h3><p class="hanger__price">{pr}</p>
-   <div class="hanger__img">{picture('offer-' + o['id'], pre, '(min-width:819px) 18rem, 80vw', alt='')}</div>
-   <p>{e(it['short'])}</p><ul>{''.join(f'<li>{tick}<span>{e(d)}</span></li>' for d in it['details'][:3])}</ul>
-   <button class="btn btn--secondary" type="button" data-offer="{o['id']}" aria-haspopup="dialog" aria-controls="drawer">{e(x['hanger_more'])}<span class="sr-only">: {e(it['name'])}</span></button>
-  </article></div>"""
-    hangers += f"""<div class="hw"><span class="knob" aria-hidden="true"></span><article class="hanger hanger--dark" aria-labelledby="hg-cta"><h3 id="hg-cta">{e(x['hanger_cta_t'])}</h3><p style="margin:.7rem 0 1.1rem">{e(x['hanger_cta_d'])}</p><a class="btn btn--primary" href="zamow.html">{e(t['cta_main'])}</a></article></div>"""
-    offer_data = {o['id']: {"name": of['items'][o['id']]['name'], "price": price_txt(o, t), "details": of['items'][o['id']]['details'],
-                            "href": f"zamow.html?usluga={o['id']}", "picture": picture('offer-' + o['id'], pre, '(min-width:614px) 32rem, 100vw', alt='')} for o in OFFER}
-    steps = ''.join(f'<li><div><h3>{e(st["t"])}</h3><p>{e(st["d"])}</p></div></li>' for st in t['process']['steps'])
+        return (f"<small>{e(of['from'])}</small>{o['price']} {e(it['unit'])}" if o['price'] else f"<small>{e(it['unit'])}</small>")
+    svcs = ''
+    for o in OFFER:
+        it = of['items'][o['id']]
+        svcs += f"""<details class="svc" data-svc="{o['id']}"><summary><span class="svc__thumb" aria-hidden="true">{picture('offer-' + o['id'], pre, '52px', alt='')}</span><span class="svc__name">{e(it['name'])}</span><span class="svc__short">{e(it['short'])}</span><span class="svc__price">{pr(o)}</span><span class="svc__plus" aria-hidden="true"></span></summary>
+   <div class="svc__body"><div><div class="svc__inner"><span aria-hidden="true"></span><ul>{''.join(f'<li>{e(d)}</li>' for d in it['details'])}</ul><a class="btn btn--primary" href="zamow.html?usluga={o['id']}">{e(of['choose'])}</a></div></div></div></details>"""
+    preview = ''.join(f'<img data-svc="{o["id"]}" src="{pre}assets/img/offer-{o["id"]}-640.webp" width="640" height="800" alt="" loading="lazy" decoding="async">' for o in OFFER)
+    steps = ''.join(f'<li><h3>{e(st["t"])}</h3><p>{e(st["d"])}</p></li>' for st in t['process']['steps'])
     pts = ''.join(f'<li>{ICON[pp["icon"]]}<div><b>{e(pp["t"])}</b><span>{e(pp["d"])}</span></div></li>' for pp in t['about']['points'])
-    rv = t['reviews']
     src_note = e(rv['src']) + ('' if k == 'pl' else ', ' + e(rv['orig']).lower())
     small = ''.join(f'<figure><blockquote lang="pl"><p>„{e(q)}”</p></blockquote><figcaption>{src_note}</figcaption></figure>' for q in rv['items'][1:])
-    faq = ''.join(f'<details id="faq-{i+1}"><summary>{e(q["q"])}{roof()}</summary><div class="faq__a" id="faq-a-{i+1}"><div><p>{e(q["a"])}</p></div></div></details>' for i, q in enumerate(t['faq']['items']))
-    hero_srcs = lambda slot, fmt: ', '.join(f"{pre}assets/img/{slot}-{w}.{fmt} {w}w" for w in IMG[slot]['widths'])
-    giant = '<svg class="offer2__giant" viewBox="0 0 600 420" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 210 300 12l290 198"/><path d="M80 162v250h440V162"/><path d="M455 120V40h45v112"/><rect x="236" y="250" width="128" height="128"/><path d="M300 250v128M236 314h128"/></svg>'
+    faq = ''.join(f'<details id="faq-{i+1}"><summary>{e(q["q"])}<span class="pm" aria-hidden="true"></span></summary><div class="faq__a" id="faq-a-{i+1}"><div><p>{e(q["a"])}</p></div></div></details>' for i, q in enumerate(t['faq']['items']))
+    hs = lambda slot, fmt: ', '.join(f"{pre}assets/img/{slot}-{w}.{fmt} {w}w" for w in IMG[slot]['widths'])
     out = head(t, pre, '', t['meta_title'], t['meta_desc']) + f"""<link rel="stylesheet" href="{pre}assets/css/sections.css">
-<link rel="preload" as="image" type="image/avif" imagesrcset="{hero_srcs('hero-desktop','avif')}" imagesizes="55vw" media="(min-width:819px)">
-<link rel="preload" as="image" type="image/avif" imagesrcset="{hero_srcs('hero-mobile','avif')}" imagesizes="100vw" media="(max-width:818px)">
+<link rel="preload" as="image" type="image/avif" imagesrcset="{hs('hero-desktop','avif')}" imagesizes="90vw" media="(min-width:819px)">
+<link rel="preload" as="image" type="image/avif" imagesrcset="{hs('hero-mobile','avif')}" imagesizes="100vw" media="(max-width:818px)">
 {jsonld(t)}
 </head>
 <body>
 {nav(t, pre, '', True)}
-<main id="main">
-<section class="hero2 sec" aria-labelledby="h1">
- <div class="hero2__text">
-  <h1 id="h1">{roof()}<span>{e(h['h1'])}</span></h1>
-  <p class="hero2__line">{e(h['line'])}</p>
-  <p class="hero2__lead">{e(h['lead'])}</p>
-  <div class="hero2__ctas"><a class="btn btn--primary" href="zamow.html">{e(t['cta_main'])}</a><a class="btn btn--secondary" href="{TEL}">{PHONE}{TEL_TXT}</a></div>
-  <a class="hero2__proof" href="{MAPS}" rel="noopener"><q>{e(x['hero_quote'])}</q><span class="stars" aria-hidden="true">{STAR*5}</span><small>{e(h['rating'])}, {e(x['hero_quote_src'])}</small></a>
+<main id="main" class="stack">
+<section class="sheet hero3" aria-labelledby="h1"><div class="sheet__in">
+ <div class="hero3__top">
+  <div><h1 id="h1">{e(h['h1'])}</h1><p class="hero3__line">{e(h['line'])}</p></div>
+  <div class="hero3__side"><p class="hero3__lead">{e(h['lead'])}</p><p class="hero3__price">{e(h['price'])}</p>
+   <div class="hero3__ctas"><a class="btn btn--primary" href="zamow.html">{e(t['cta_main'])}</a><a class="btn btn--secondary" href="{TEL}">{PHONE}{TEL_TXT}</a></div></div>
  </div>
- <div class="hero2__media">
-  <picture><source media="(min-width:819px)" type="image/avif" srcset="{hero_srcs('hero-desktop','avif')}" sizes="55vw"><source media="(min-width:819px)" type="image/webp" srcset="{hero_srcs('hero-desktop','webp')}" sizes="55vw"><source type="image/avif" srcset="{hero_srcs('hero-mobile','avif')}" sizes="100vw"><source type="image/webp" srcset="{hero_srcs('hero-mobile','webp')}" sizes="100vw"><img src="{pre}assets/img/hero-mobile-1024.webp" width="1024" height="1280" alt="{e(IMG['hero-desktop']['alt'])}" fetchpriority="high" decoding="async" style="object-position:{IMG['hero-desktop']['focal']}"></picture>
-  <div class="glass" aria-hidden="true"><div class="fog"></div><div class="cloth"></div></div>
-  <div class="hw tag-price"><span class="knob" aria-hidden="true"></span><div class="hanger"><p class="hanger__price" style="margin:0 0 .2rem">{e(h['price'])}</p><p>{e(t['offer']['items']['dom']['name'])} {e(of['from'])} 250 {e(of['items']['dom']['unit'])}</p></div></div>
+ <div class="hero3__media">
+  <picture><source media="(min-width:819px)" type="image/avif" srcset="{hs('hero-desktop','avif')}" sizes="90vw"><source media="(min-width:819px)" type="image/webp" srcset="{hs('hero-desktop','webp')}" sizes="90vw"><source type="image/avif" srcset="{hs('hero-mobile','avif')}" sizes="100vw"><source type="image/webp" srcset="{hs('hero-mobile','webp')}" sizes="100vw"><img src="{pre}assets/img/hero-mobile-1024.webp" width="1024" height="1280" alt="{e(IMG['hero-desktop']['alt'])}" fetchpriority="high" decoding="async" style="object-position:35% 55%"></picture>
+  <a class="chip" href="{MAPS}" rel="noopener"><span class="stars" aria-hidden="true">{STAR*5}</span>{e(h['rating'])}</a>
  </div>
-</section>
+</div></section>
 
-<section class="offer2 sec" id="oferta" aria-labelledby="h-oferta">
- {giant}
- <div class="offer2__head"><p class="kicker">{roof()}{e(of['eyebrow'])}</p><h2 class="h-sec" id="h-oferta">{e(of['h2'])}</h2><p class="lead">{e(of['lead'])}</p></div>
- <div class="hangers">{hangers}</div>
-</section>
+<section class="sheet sheet--white offer3" id="oferta" aria-labelledby="h-oferta"><div class="sheet__in">
+ <div class="offer3__head"><div><p class="label">{e(of['eyebrow'])}</p><h2 class="h-sec" id="h-oferta">{e(of['h2'])}</h2></div><p class="lead">{e(of['lead'])}</p></div>
+ <div class="svc-list">{svcs}</div>
+</div></section>
 
-<section class="process2 sec" id="jak" aria-labelledby="h-jak">
- <div class="process2__in">
-  <div class="process2__media">{picture('process-02', pre, '(min-width:819px) 50vw, 100vw')}</div>
-  <div class="process2__body"><p class="kicker">{roof()}{e(t['process']['eyebrow'])}</p><h2 class="h-sec" id="h-jak">{e(t['process']['h2'])}</h2><ol class="steps2">{steps}</ol></div>
+<section class="sheet sheet--sky process3" id="jak" aria-labelledby="h-jak"><div class="sheet__in">
+ <div class="process3__grid"><div><p class="label">{e(t['process']['eyebrow'])}</p><h2 class="h-sec" id="h-jak">{e(t['process']['h2'])}</h2><p class="lead" style="margin-top:1rem">{e(x['tape'])}</p></div>
+  <div class="process3__media">{picture('process-02', pre, '(min-width:819px) 50vw, 100vw')}</div></div>
+ <ol class="steps3"><span class="steps3__line" aria-hidden="true"><i></i></span>{steps}</ol>
+</div></section>
+
+<section class="sheet about3" id="onas" aria-labelledby="h-onas"><div class="sheet__in">
+ <div class="about3__grid">
+  <div class="about3__pics"><div class="a">{picture('about-01', pre, '(min-width:819px) 45vw, 100vw')}</div><div class="b">{picture('about-02', pre, '20vw', alt='')}</div></div>
+  <div class="about3__text"><p class="label">{e(t['about']['eyebrow'])}</p><h2 class="h-sec" id="h-onas">{e(t['about']['h2'])}</h2><p class="lead">{e(t['about']['lead'])}</p><ul class="about3__points">{pts}</ul></div>
  </div>
-</section>
-<div class="tape-wrap"><div class="tape" role="note"><p>{e(x['tape'])}</p></div></div>
+</div></section>
 
-<section class="about2 sec" id="onas" aria-labelledby="h-onas">
- <div class="about2__in">
-  <div class="about2__small">{picture('about-02', pre, '25vw')}</div>
-  <div class="about2__media">{picture('about-01', pre, '(min-width:819px) 66vw, 100vw')}</div>
-  <div class="about2__card"><h2 class="h-sec" id="h-onas">{e(t['about']['h2'])}</h2><p class="lead">{e(t['about']['lead'])}</p><ul class="about2__points">{pts}</ul></div>
- </div>
-</section>
+<section class="sheet sheet--sky reviews3" id="opinie" aria-labelledby="h-opinie"><div class="sheet__in">
+ <h2 class="label" id="h-opinie">{e(rv['h2'])}</h2>
+ <figure style="margin:0"><blockquote class="reviews3__big" lang="pl"><p>„{e(rv['items'][0])}”</p></blockquote>
+  <figcaption class="reviews3__meta"><span class="stars" role="img" aria-label="5/5">{STAR*5}</span><span>{src_note}</span><a class="link" href="{MAPS}" rel="noopener">{e(rv['more'])}</a></figcaption></figure>
+ <div class="reviews3__row">{small}</div>
+</div></section>
 
-<section class="reviews2 sec" id="opinie" aria-labelledby="h-opinie">
- <h2 class="kicker" id="h-opinie">{roof()}{e(rv['h2'])}</h2>
- <figure style="margin:0"><blockquote class="reviews2__big" lang="pl"><p style="display:inline">{e(rv['items'][0])}</p></blockquote>
-  <figcaption class="reviews2__meta"><span class="stars" role="img" aria-label="5/5">{STAR*5}</span><span>{src_note}</span><a class="link" href="{MAPS}" rel="noopener">{e(rv['more'])}</a></figcaption></figure>
- <div class="reviews2__row">{small}</div>
-</section>
-
-<section class="faq2 sec" id="faq" aria-labelledby="h-faq">
- <h2 class="h-sec" id="h-faq">{e(t['faq']['h2'])}</h2>
+<section class="sheet sheet--white faq3" id="faq" aria-labelledby="h-faq"><div class="sheet__in" style="display:contents">
+ <div><p class="label">{e(t['faq']['eyebrow'])}</p><h2 class="h-sec" id="h-faq">{e(t['faq']['h2'])}</h2></div>
  <div class="faq faq__list">{faq}</div>
-</section>
+</div></section>
 
-<section class="close2 sec" aria-labelledby="h-close">
- <div class="close2__in">
-  <div class="close2__text"><h2 class="h-sec" id="h-close">{e(t['close']['h2'])}</h2><p>{e(t['close']['lead'])}</p>
-   <a class="close2__tel" href="{TEL}">{TEL_TXT}</a>
-   <div class="hero2__ctas"><a class="btn btn--primary" href="zamow.html">{e(t['cta_main'])}</a><a class="btn btn--ghost-light" href="mailto:{MAIL}">E-mail</a></div></div>
-  <div class="close2__media">{picture('cta-bg', pre, '(min-width:819px) 58vw, 100vw', alt='')}</div>
+<section class="sheet sheet--ink close3" aria-labelledby="h-close"><div class="sheet__in">
+ <div class="close3__grid">
+  <div><h2 class="h-sec" id="h-close">{e(t['close']['h2'])}</h2><p style="margin-top:1rem">{e(t['close']['lead'])}</p>
+   <a class="close3__tel" href="{TEL}">{TEL_TXT}</a>
+   <div class="close3__ctas"><a class="btn btn--primary" href="zamow.html">{e(t['cta_main'])}</a><a class="btn btn--ghost-light" href="mailto:{MAIL}">E-mail</a></div></div>
+  <div class="close3__media">{picture('cta-bg', pre, '(min-width:819px) 45vw, 100vw', alt='')}</div>
  </div>
-</section>
+</div></section>
 </main>
-
-<dialog class="drawer" id="drawer" aria-labelledby="drawer-title">
- <div class="drawer__grip" aria-hidden="true"></div>
- <button class="drawer__close" type="button">{XICON}<span class="sr-only">{e(of['close'])}</span></button>
- <div class="drawer__img" data-d="img"></div>
- <div class="drawer__body"><h2 id="drawer-title" data-d="name"></h2><p class="drawer__price" data-d="price"></p><ul class="drawer__list" data-d="list"></ul><a class="btn btn--primary" data-d="cta" href="zamow.html">{e(of['choose'])}</a></div>
-</dialog>
-<script type="application/json" id="offer-data">{json.dumps(offer_data, ensure_ascii=False).replace('</', '<\\/')}</script>
+<div class="preview" aria-hidden="true">{preview}</div>
 
 <div class="sticky" role="region" aria-label="{e(t['cta_main'])}"><a class="btn btn--primary" href="zamow.html">{e(t['sticky']['order'])}</a><a class="btn btn--secondary" href="{TEL}">{PHONE}{e(t['sticky']['call'])}</a></div>
 {footer(t, pre, True)}
