@@ -14,3 +14,9 @@
 - Grafika cennika na FB jest kwadratowym kadrem dłuższego plakatu: cena mycia okien ucięta.
 - Do poprawy w instrukcji: w etapie 1 od razu przejrzeć zakładkę Zdjęcia na FB (cennik, logo, realizacje) i zapytać, czy logo klienta zostaje; dopisać metodę pobierania obrazów z FB.
 - Czas: ~25 min.
+
+## Etap 3 — 2026-12-10
+- Zadziałało: labs.google/fx/tools/flow przekierowuje na flow.google.com; tryb Obraz, Nano Banana 3, 2K, 0 punktów; kolejka wielu promptów naraz (Enter); proporcje 16:9 / 4:5 / 3:2 / 21:9 w menu. Pobieranie: grid → klik obrazu → „Pobierz multimedia” (1028,37) → „2K Rozmiar oryginalny” (1047,85), między nimi czekać 1 s.
+- Zacięło się: długi skrypt JS z pętlą pobierania przekroczył 45 s limitu CDP i zawiesił się na menu → robić pętlę w browser_batch z prawdziwymi kliknięciami. Po wpisaniu długiego promptu pole się rozrasta i kliknięcie w ustawienia trafia w kafelek → po wpisaniu zawsze Enter, nie klik. Pobrane pliki mają nazwy z opisu Flow → mapowanie po kolejności mtime.
+- Czas: ~20 min (generowanie ~2 min dla 30 obrazów).
+- Do poprawy w instrukcji: dopisać te koordynaty/kroki, krótszy stały blok promptu (~400 znaków) wystarcza na spójność.

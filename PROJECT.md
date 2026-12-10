@@ -4,7 +4,7 @@
 |---|---|---|---|
 | 1 Ekstrakcja | done | 2026-12-10 | strona premium test |
 | 2 Brand book | done | 2026-12-10 | strona premium test |
-| 3 Zdjęcia Flow | todo | | |
+| 3 Zdjęcia Flow | done | 2026-12-10 | strona premium test |
 | 4 Projekt UX/UI | todo | | |
 | 5 Budowa | todo | | |
 | 6 Zamówienia | todo (pominięty w TEST) | | |
@@ -28,6 +28,7 @@
 - Języki: PL (domyślny), UA, EN — trzy wersje strony (`/`, `/ua/`, `/en/`), hreflang
 
 ## Decyzje (log)
+- 2026-12-10 [3] Flow: projekt „gru 10 - 16:08”, Nano Banana 3, 2K, 15 slotów × 2 warianty; wybrano 15, pobrane za zgodą Fabiana. Sceny ilustracyjne. Wideo hero pominięte (D).
 - 2026-12-10 [2] Fabian: hasło „Wracasz do domu, perfekcyjnie czystego.”, kierunek moodboardu OK.
 - 2026-12-10 [1] Fabian zaakceptował hipotezy (Opiekun + Twórca, wordmark, len + błękit, forma „Ty”) i dodał wersje UA i EN.
 - 2026-12-10 [1] Tryb zamówień: wycena. Domena: podgląd.
@@ -41,7 +42,7 @@
 - Obszar: powiat oleśnicki.
 
 ## Następny krok
-- Etap 3 — zdjęcia w Google Flow.
+- Etap 4 — projekt UX/UI.
 
 ## Brakujące kadry
 - (brak)

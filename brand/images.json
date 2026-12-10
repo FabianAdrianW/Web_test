@@ -1,0 +1,310 @@
+[
+ {
+  "slot": "about-01",
+  "src": "assets/img/about-01",
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "formats": [
+   "avif",
+   "webp"
+  ],
+  "ratio": "3:2",
+  "w": 2496,
+  "h": 1664,
+  "alt": "Dwie kobiety ścielą łóżko w jasnej sypialni.",
+  "focal": "50% 50%",
+  "prompt_ref": "flow_prompts.md#about-01",
+  "illustrative": true
+ },
+ {
+  "slot": "about-02",
+  "src": "assets/img/about-02",
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "formats": [
+   "avif",
+   "webp"
+  ],
+  "ratio": "3:2",
+  "w": 2496,
+  "h": 1664,
+  "alt": "Czysta łazienka z rośliną na umywalce.",
+  "focal": "50% 50%",
+  "prompt_ref": "flow_prompts.md#about-02",
+  "illustrative": true
+ },
+ {
+  "slot": "cta-bg",
+  "src": "assets/img/cta-bg",
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "formats": [
+   "avif",
+   "webp"
+  ],
+  "ratio": "21:9",
+  "w": 2720,
+  "h": 1165,
+  "alt": "Spokojny salon wieczorem, zapalone lampy.",
+  "focal": "50% 50%",
+  "prompt_ref": "flow_prompts.md#cta-bg",
+  "illustrative": true
+ },
+ {
+  "slot": "hero-desktop",
+  "src": "assets/img/hero-desktop",
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "formats": [
+   "avif",
+   "webp"
+  ],
+  "ratio": "16:9",
+  "w": 2720,
+  "h": 1530,
+  "alt": "Jasny, posprzątany salon z sofą i kawą na stoliku, światło z okna.",
+  "focal": "40% 50%",
+  "prompt_ref": "flow_prompts.md#hero-desktop",
+  "illustrative": true
+ },
+ {
+  "slot": "hero-mobile",
+  "src": "assets/img/hero-mobile",
+  "widths": [
+   640,
+   1024,
+   1600
+  ],
+  "formats": [
+   "avif",
+   "webp"
+  ],
+  "ratio": "4:5",
+  "w": 1817,
+  "h": 2272,
+  "alt": "Posprzątany salon w porannym świetle.",
+  "focal": "50% 60%",
+  "prompt_ref": "flow_prompts.md#hero-mobile",
+  "illustrative": true
+ },
+ {
+  "slot": "offer-biuro",
+  "src": "assets/img/offer-biuro",
+  "widths": [
+   640,
+   1024,
+   1600
+  ],
+  "formats": [
+   "avif",
+   "webp"
+  ],
+  "ratio": "4:5",
+  "w": 1817,
+  "h": 2272,
+  "alt": "Czyste biuro po godzinach z dwoma biurkami.",
+  "focal": "50% 50%",
+  "prompt_ref": "flow_prompts.md#offer-biuro",
+  "illustrative": true
+ },
+ {
+  "slot": "offer-dom",
+  "src": "assets/img/offer-dom",
+  "widths": [
+   640,
+   1024,
+   1600
+  ],
+  "formats": [
+   "avif",
+   "webp"
+  ],
+  "ratio": "4:5",
+  "w": 1817,
+  "h": 2272,
+  "alt": "Kobieta wnosi koszyk ze środkami po drewnianych schodach.",
+  "focal": "50% 50%",
+  "prompt_ref": "flow_prompts.md#offer-dom",
+  "illustrative": true
+ },
+ {
+  "slot": "offer-mieszkanie",
+  "src": "assets/img/offer-mieszkanie",
+  "widths": [
+   640,
+   1024,
+   1600
+  ],
+  "formats": [
+   "avif",
+   "webp"
+  ],
+  "ratio": "4:5",
+  "w": 1817,
+  "h": 2272,
+  "alt": "Kobieta przeciera blat w jasnej kuchni.",
+  "focal": "50% 50%",
+  "prompt_ref": "flow_prompts.md#offer-mieszkanie",
+  "illustrative": true
+ },
+ {
+  "slot": "offer-ogrod",
+  "src": "assets/img/offer-ogrod",
+  "widths": [
+   640,
+   1024,
+   1600
+  ],
+  "formats": [
+   "avif",
+   "webp"
+  ],
+  "ratio": "4:5",
+  "w": 1817,
+  "h": 2272,
+  "alt": "Kobieta zamiata liście na drewnianym tarasie.",
+  "focal": "50% 50%",
+  "prompt_ref": "flow_prompts.md#offer-ogrod",
+  "illustrative": true
+ },
+ {
+  "slot": "offer-okna",
+  "src": "assets/img/offer-okna",
+  "widths": [
+   640,
+   1024,
+   1600
+  ],
+  "formats": [
+   "avif",
+   "webp"
+  ],
+  "ratio": "4:5",
+  "w": 1817,
+  "h": 2272,
+  "alt": "Dłoń z żółtą ściereczką na szybie, za nią niebo.",
+  "focal": "50% 50%",
+  "prompt_ref": "flow_prompts.md#offer-okna",
+  "illustrative": true
+ },
+ {
+  "slot": "offer-remont",
+  "src": "assets/img/offer-remont",
+  "widths": [
+   640,
+   1024,
+   1600
+  ],
+  "formats": [
+   "avif",
+   "webp"
+  ],
+  "ratio": "4:5",
+  "w": 1817,
+  "h": 2272,
+  "alt": "Kobieta zdejmuje taśmę z okna w odnowionym mieszkaniu.",
+  "focal": "50% 50%",
+  "prompt_ref": "flow_prompts.md#offer-remont",
+  "illustrative": true
+ },
+ {
+  "slot": "og-image",
+  "src": "assets/img/og-image",
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "formats": [
+   "avif",
+   "webp"
+  ],
+  "ratio": "1.91:1",
+  "w": 2720,
+  "h": 1530,
+  "alt": "Jasny przedpokój z ławką, kluczami i żółtą ściereczką.",
+  "focal": "60% 50%",
+  "prompt_ref": "flow_prompts.md#og-image",
+  "illustrative": true
+ },
+ {
+  "slot": "process-01",
+  "src": "assets/img/process-01",
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "formats": [
+   "avif",
+   "webp"
+  ],
+  "ratio": "3:2",
+  "w": 2496,
+  "h": 1664,
+  "alt": "Dłoń pisze wiadomość na telefonie przy kuchennym stole.",
+  "focal": "50% 50%",
+  "prompt_ref": "flow_prompts.md#process-01",
+  "illustrative": true
+ },
+ {
+  "slot": "process-02",
+  "src": "assets/img/process-02",
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "formats": [
+   "avif",
+   "webp"
+  ],
+  "ratio": "3:2",
+  "w": 2496,
+  "h": 1664,
+  "alt": "Koszyk ze środkami i odkurzacz przy drzwiach mieszkania.",
+  "focal": "50% 50%",
+  "prompt_ref": "flow_prompts.md#process-02",
+  "illustrative": true
+ },
+ {
+  "slot": "process-03",
+  "src": "assets/img/process-03",
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "formats": [
+   "avif",
+   "webp"
+  ],
+  "ratio": "3:2",
+  "w": 2496,
+  "h": 1664,
+  "alt": "Ręka w rękawicy poleruje szybę piekarnika.",
+  "focal": "50% 50%",
+  "prompt_ref": "flow_prompts.md#process-03",
+  "illustrative": true
+ }
+]
