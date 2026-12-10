@@ -1,0 +1,332 @@
+{
+  "brand": {
+    "name": "Perfekcyjna Czystość",
+    "short": "Perfekcyjna Czystość",
+    "descriptor": "Sprzątanie mieszkań i domów · Oleśnica",
+    "promise": "Wracasz do domu, perfekcyjnie czystego.",
+    "essence": "Dom gotowy na Twój powrót.",
+    "tagline_existing": "Czysty dom – lepsze życie"
+  },
+  "contact": {
+    "phone": "+48 577 313 847",
+    "phone_href": "tel:+48577313847",
+    "email": "perfekcyjnaczystoscz@gmail.com",
+    "address": "ul. Ignacego Paderewskiego 4c/5, 56-400 Oleśnica",
+    "area": "Oleśnica i powiat oleśnicki",
+    "legal": "Perfekcyjna Czystość Yuliia Vulko",
+    "nip": "do uzupełnienia",
+    "hours": "pon.–sob. 8:00–21:00 (hipoteza, Google: do 21:00)",
+    "languages": [
+      "pl",
+      "uk",
+      "en"
+    ],
+    "rating": {
+      "value": 5.0,
+      "count": 21,
+      "source": "Google",
+      "date": "2026-12"
+    }
+  },
+  "tokens": {
+    "color": {
+      "accent": "#1B5E9E",
+      "sky": "#42A7F5",
+      "sun": "#F5D24A",
+      "paper": "#F7F5F0",
+      "ink": "#14263A",
+      "muted": "#566273",
+      "white": "#FFFFFF",
+      "line": "#DCE3EA",
+      "surface": "#E8F3FD"
+    },
+    "color_names": {
+      "accent": "Głęboki błękit",
+      "sky": "Niebo (z logo)",
+      "sun": "Słońce (z logo)",
+      "paper": "Jasny len",
+      "ink": "Granat nocny",
+      "muted": "Łupek",
+      "white": "Biel",
+      "line": "Mgła",
+      "surface": "Szyba"
+    },
+    "font": {
+      "display": "Literata",
+      "body": "Onest",
+      "license": "SIL Open Font License 1.1 (oba), subsety latin, latin-ext, cyrillic"
+    },
+    "type_scale": {
+      "display": "clamp(2.6rem, 6vw, 5.2rem)",
+      "h1": "clamp(2.2rem, 4.6vw, 3.8rem)",
+      "h2": "clamp(1.7rem, 3.2vw, 2.6rem)",
+      "h3": "1.25rem",
+      "body": "1.0625rem",
+      "small": "0.9375rem",
+      "label": "0.75rem"
+    },
+    "radius": "3px",
+    "grid": 12,
+    "line_width": "1px",
+    "palette5": [
+      "sky",
+      "sun",
+      "accent",
+      "paper",
+      "ink"
+    ]
+  },
+  "voice": {
+    "address": "Ty",
+    "yes": [
+      "ciepły",
+      "dokładny",
+      "spokojny"
+    ],
+    "no": [
+      "krzykliwy",
+      "korporacyjny",
+      "tani"
+    ],
+    "banned": [
+      "kompleksowo",
+      "kompleksowe",
+      "profesjonalnie",
+      "profesjonalny",
+      "najwyższa jakość",
+      "pasja",
+      "szeroka oferta",
+      "lśniąco",
+      "tanio",
+      "sprzątaczka",
+      "konkurencyjne ceny"
+    ],
+    "rule": "Sytuacja klienta → co zrobimy → co zobaczysz po powrocie → następny krok",
+    "pairs": [
+      [
+        "kompleksowe usługi sprzątania",
+        "sprzątamy całe mieszkanie, z szafkami w środku"
+      ],
+      [
+        "profesjonalny sprzęt",
+        "przywozimy odkurzacz, mopy i środki, Ty nic nie szykujesz"
+      ],
+      [
+        "najwyższa jakość",
+        "sprawdzasz z nami każdy pokój przed wyjściem"
+      ],
+      [
+        "konkurencyjne ceny",
+        "sprzątanie mieszkania od 120 zł"
+      ],
+      [
+        "skontaktuj się z nami",
+        "napisz metraż, odpiszemy z ceną"
+      ]
+    ],
+    "note": "„perfekcyjnie” tylko w haśle (gra z nazwą); poza nim nie używamy superlatywów."
+  },
+  "archetype": {
+    "primary": "Opiekun",
+    "supporting": "Twórca",
+    "shadow_avoid": "Bez zdrobnień i słodkości (cień Opiekuna), bez technicznego dystansu (cień Twórcy): konkretne liczby, terminy i efekt dla domownika."
+  },
+  "soul": {
+    "brand_line": "Wracasz do domu, perfekcyjnie czystego.",
+    "metaphor": "dom i okno — błękit nieba za czystą szybą",
+    "motif": "żółta linia dachu z logo: kąt rozwarty, kreska 1,5–2 px w kolorze Słońce",
+    "prop": "żółta lniana ściereczka (#F5D24A) w każdym kadrze",
+    "photo_world": "późny ranek, miękkie światło z okna po lewej, białe i lniane ściany, dąb, rośliny",
+    "section_schema": "eyebrow > h2 > lead > cta"
+  },
+  "contexts": [
+    {
+      "id": "mieszkanie",
+      "label": "MIESZKANIE",
+      "meaning": "Zapracowany mieszkaniec bloku odzyskuje weekend.",
+      "image": "context-mieszkanie"
+    },
+    {
+      "id": "dom",
+      "label": "DOM",
+      "meaning": "Rodzina z dziećmi, dom gotowy przed gośćmi albo świętami.",
+      "image": "context-dom"
+    },
+    {
+      "id": "wynajem",
+      "label": "WYNAJEM",
+      "meaning": "Mieszkanie czyste przed nowym najemcą.",
+      "image": "context-wynajem"
+    },
+    {
+      "id": "przeprowadzka",
+      "label": "PRZEPROWADZKA",
+      "meaning": "Nowe mieszkanie albo koniec remontu: pył, okna, szafki od środka.",
+      "image": "context-przeprowadzka"
+    }
+  ],
+  "method": [
+    "Piszesz metraż i termin",
+    "Potwierdzamy cenę i godzinę",
+    "Przyjeżdżamy z własnym sprzętem",
+    "Sprawdzasz efekt razem z nami"
+  ],
+  "messages": {
+    "hero": "Wracasz do domu, perfekcyjnie czystego.",
+    "short": "Sprzątamy mieszkania i domy w Oleśnicy. Przyjeżdżamy punktualnie, z własnym sprzętem.",
+    "cta": "Wyceń sprzątanie"
+  },
+  "motion": {
+    "character": "Opiekun: miękki i wolny, jak odsłanianie zasłony. Twórca: precyzyjne zatrzymanie bez odbić.",
+    "duration_ms": [
+      450,
+      650
+    ],
+    "duration_micro_ms": 220,
+    "easing": "cubic-bezier(.22,.61,.36,1)",
+    "easing_out": "cubic-bezier(.16,1,.3,1)",
+    "reveal": "clip-path inset od góry (zasłona), opacity + translateY 20px dla tekstu",
+    "avoid": [
+      "sprężyste odbicia (bounce)",
+      "obroty",
+      "parallax szybszy niż 0.15",
+      "migające liczniki",
+      "animacje dłuższe niż 900 ms"
+    ]
+  },
+  "composition": {
+    "grid": 12,
+    "break_rules": [
+      "zdjęcie ze spadem do krawędzi ekranu, strony naprzemiennie",
+      "karta tekstu nachodzi na zdjęcie (ujemny margines 64–96 px)",
+      "nagłówek wysunięty o jedną kolumnę poza kontener tekstu",
+      "wąska kolumna tekstu (4 kol.) przy szerokim zdjęciu (7 kol.)",
+      "maks. jedna sekcja wyśrodkowana na stronę"
+    ],
+    "offset_pattern": "2-6 / 7-bleed · bleed-6 / 8-12 · 3-11 karta na zdjęciu · 1-5 / 6-bleed",
+    "bleed_side": "alternate",
+    "vertical_rhythm_px": [
+      96,
+      160,
+      120
+    ]
+  },
+  "offer": [
+    {
+      "id": "mieszkanie",
+      "name": "Sprzątanie mieszkania",
+      "short": "Kurze, podłogi, kuchnia i łazienka. Raz albo regularnie.",
+      "price": 120,
+      "unit": "zł",
+      "orderable": true,
+      "details": [
+        "Odkurzanie i mycie podłóg we wszystkich pokojach",
+        "Kurze na meblach, parapetach i listwach",
+        "Kuchnia: blaty, fronty szafek, zlew, płyta",
+        "Łazienka: prysznic lub wanna, umywalka, WC, lustra",
+        "Wyniesienie śmieci",
+        "Cena zależy od metrażu i zakresu; dokładną podajemy po wiadomości"
+      ]
+    },
+    {
+      "id": "dom",
+      "name": "Sprzątanie domu",
+      "short": "Cały dom z piętrami, schodami i kilkoma łazienkami.",
+      "price": 250,
+      "unit": "zł",
+      "orderable": true,
+      "details": [
+        "Wszystkie pokoje, schody i korytarze",
+        "Kilka łazienek i kuchnia",
+        "Kurze także wysoko: szafy, karnisze",
+        "Na co dzień, przed gośćmi albo przed świętami",
+        "Gruntowne sprzątanie z szafkami w środku na życzenie"
+      ]
+    },
+    {
+      "id": "remont",
+      "name": "Po remoncie",
+      "short": "Pył, farba i taśmy z okien. Mieszkanie gotowe do wprowadzenia.",
+      "price": 50,
+      "unit": "zł/godz.",
+      "orderable": true,
+      "details": [
+        "Pył budowlany z każdej powierzchni",
+        "Resztki farby, silikonu i kleju",
+        "Okna z naklejkami i taśmą",
+        "Szafki od środka, zanim wniesiesz rzeczy",
+        "Czas pracy szacujemy po zdjęciach"
+      ]
+    },
+    {
+      "id": "biuro",
+      "name": "Biura",
+      "short": "Po godzinach pracy, żeby rano biuro było gotowe.",
+      "price": 100,
+      "unit": "zł",
+      "orderable": true,
+      "details": [
+        "Biurka, podłogi, kuchnia i łazienka",
+        "Kosze i segregacja śmieci",
+        "Jednorazowo albo w stałe dni",
+        "Godziny dopasowane do pracy biura"
+      ]
+    },
+    {
+      "id": "okna",
+      "name": "Mycie okien",
+      "short": "Szyby, ramy i parapety. Bez smug, z obu stron.",
+      "price": null,
+      "unit": "cena po wiadomości",
+      "orderable": true,
+      "details": [
+        "Szyby z obu stron",
+        "Ramy, uszczelki i parapety",
+        "Drzwi balkonowe",
+        "Cena zależy od liczby i wielkości okien"
+      ]
+    },
+    {
+      "id": "ogrod",
+      "name": "Ogród i podwórko",
+      "short": "Taras, podjazd, liście i porządek wokół domu.",
+      "price": 50,
+      "unit": "zł",
+      "orderable": true,
+      "details": [
+        "Zamiatanie tarasu, podjazdu i ścieżek",
+        "Grabienie liści",
+        "Mycie mebli ogrodowych",
+        "Porządek po sezonie"
+      ]
+    }
+  ],
+  "photo": {
+    "world": "Bright modernised Polish apartment in late morning, white and warm linen walls, light oak floors and furniture, linen textiles, a few green plants, tidy and lived-in",
+    "light": "soft natural daylight streaming from a window on the left, gentle long shadows, no harsh highlights",
+    "palette": "soft white, light oak, pale sky-blue accents, linen; calm and airy",
+    "prop": "a folded sunny-yellow linen cleaning cloth (#F5D24A)",
+    "negative_space": "right"
+  },
+  "pricing_note": "Ceny „od” z cennika firmy na Facebooku (post 28 lipca, Oleśnica i okolice). Cena mycia okien nieczytelna na grafice (ucięta) — do uzupełnienia.",
+  "logo": {
+    "source": "Facebook (zdjęcie profilowe, 960×960), decyzja Fabiana 2026-12-10",
+    "files": [
+      "brand/logo/logo-badge.png",
+      "brand/logo/logo-badge-512.png",
+      "brand/logo/logo-badge-256.png",
+      "brand/logo/logo-badge-180.png",
+      "brand/logo/logo-badge-64.png",
+      "brand/logo/logo-badge-32.png"
+    ],
+    "form": "okrągła plakietka (jak na FB), obok nazwa składana krojem Literata",
+    "min_size_px": 40,
+    "clearspace": "25% średnicy",
+    "colors": {
+      "sky": "#42A7F5",
+      "sun": "#F5D24A",
+      "pink": "#F396B5"
+    },
+    "note": "Logo rastrowe; wektoryzacja w backlogu. Biały napis na błękicie ma kontrast 2,6:1 — logotyp jest wyłączony z wymogu WCAG, nazwa firmy zawsze też tekstem obok."
+  }
+}

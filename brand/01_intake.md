@@ -18,7 +18,17 @@ Data ekstrakcji: 2026-12-10, przez Chrome (Facebook, Google Maps, Google Search)
 | Języki obsługi | polski, ukraiński, angielski („Mówimy w trzech językach”) | S: FB |
 
 ## 2. Oferta
-Brak cennika i listy usług w źródłach. Z opinii i kategorii Google wynika:
+**Cennik firmy** (S: grafika na FB, post 28 lipca 2026, „Oleśnica i okolice”, hasło „Czysty dom – lepsze życie”):
+| Usługa | Cena |
+|---|---|
+| Mieszkanie | od 120 zł |
+| Domy | od 250 zł |
+| Po remoncie | od 50 zł/godz. |
+| Biura | od 100 zł |
+| Sprzątanie ogrody i podwórka | od 50 zł |
+| Mycie okien | cena ucięta na grafice — brak |
+
+Z opinii i kategorii Google wynika dodatkowo:
 - sprzątanie standardowe mieszkań i domów (S: tagi usług w opiniach Google)
 - ogólne utrzymanie domu / sprzątanie cykliczne (S: tagi)
 - sprzątanie gruntowne / dogłębne (S: tagi, opinia o „gruntownym sprzątaniu”)
@@ -57,7 +67,7 @@ Brak cennika i listy usług w źródłach. Z opinii i kategorii Google wynika:
 - Kolory (odczyt wizualny, nie z pliku): błękit nieba ok. `#3EA8E5`, żółty ok. `#F7D348`, biel. Banner FB: jasnoniebieski.
 - Fonty: brak strony, brak informacji.
 - Styl zdjęć FB: stock (rękawice, gąbki na niebiesko-różowym tle), rolki z realizacji z muzyką.
-- Pliku logo nie pobrano (wymaga zgody na pobranie) → w etapie 2 wordmark (D).
+- Logo pobrane z FB (zdjęcie profilowe 960×960, JPG) na prośbę Fabiana → `brand/client-assets/logo-facebook.jpg`. Kolory z pliku: błękit `#42A7F5`, żółty `#F5D24A`/`#FEDC42`, róż `#F396B5`, biel. Logo zostaje (decyzja Fabiana).
 
 ## 7. Istniejące zdjęcia
 | Zdjęcie | Ocena |
@@ -65,6 +75,8 @@ Brak cennika i listy usług w źródłach. Z opinii i kategorii Google wynika:
 | Avatar/logo FB | tylko referencja (clipart, niska rozdzielczość) |
 | Grafika „Jak zamówić” (rękawice, gąbki) | odrzucić (stock, tekst w kadrze) |
 | Rolki „Dzisiejsze sprzątanie” | tylko referencja (efekty realizacji, telefonowe) |
+| Zdjęcia wnętrz po sprzątaniu (kuchnia, łazienka, sypialnia, ok. 8 szt.) | referencja / ewentualnie galeria realizacji po zgodzie klientki (nie pobrane) |
+| Grafika „Cennik usług” | źródło cen, na stronę nie (tekst w obrazie, styl clipart AI) |
 
 ## 8. Kanały
 - Facebook: 26 obserwujących, posty nieregularne (2024, potem 11.2026), treści dwujęzyczne PL/UA (S).
