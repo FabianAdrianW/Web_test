@@ -5,12 +5,13 @@
 | 1 Ekstrakcja | done | 2026-12-10 | strona premium test |
 | 2 Brand book | done | 2026-12-10 | strona premium test |
 | 3 Zdjęcia Flow | done | 2026-12-10 | strona premium test |
-| 4 Projekt UX/UI | todo | | |
-| 5 Budowa | todo | | |
+| 4 Projekt UX/UI | done | 2026-12-10 | strona premium test |
+| 5 Budowa | in-progress | 2026-12-10 | strona premium test |
 | 6 Zamówienia | todo (pominięty w TEST) | | |
 | 7 QA + deploy | todo | | |
 
 ## Ustalenia stałe
+- Podgląd testu: https://fabianadrianw.github.io/Web_test/
 - Tryb: TEST
 - Hosting testu: GitHub Pages
 - Repo: github.com/FabianAdrianW/Web_test (nazwa nadana przez Fabiana zamiast `test-<slug>-site`)
@@ -28,6 +29,8 @@
 - Języki: PL (domyślny), UA, EN — trzy wersje strony (`/`, `/ua/`, `/en/`), hreflang
 
 ## Decyzje (log)
+- 2026-12-10 [4] Fabian odrzucił v1 („wygląda jak szablon”). Przebudowa wg generator-wizytowek: kombinacja A „Zawieszki na klamce” (rekomendowana). Szczegóły: DESIGN.md.
+- 2026-12-10 [5] Trzy wersje językowe PL/UA/EN z jednego generatora (`tools/build_site.py`, teksty `design/copy.json`).
 - 2026-12-10 [3] Flow: projekt „gru 10 - 16:08”, Nano Banana 3, 2K, 15 slotów × 2 warianty; wybrano 15, pobrane za zgodą Fabiana. Sceny ilustracyjne. Wideo hero pominięte (D).
 - 2026-12-10 [2] Fabian: hasło „Wracasz do domu, perfekcyjnie czystego.”, kierunek moodboardu OK.
 - 2026-12-10 [1] Fabian zaakceptował hipotezy (Opiekun + Twórca, wordmark, len + błękit, forma „Ty”) i dodał wersje UA i EN.
@@ -42,7 +45,7 @@
 - Obszar: powiat oleśnicki.
 
 ## Następny krok
-- Etap 4 — projekt UX/UI.
+- Etap 5: Fabian włącza GitHub Pages (Settings → Pages → Source: GitHub Actions), akceptacja podglądu.
 
 ## Brakujące kadry
 - (brak)

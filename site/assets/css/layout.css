@@ -1,0 +1,25 @@
+/* layout.css — siatka 12 kol. z nazwanymi liniami, spady i przesunięcia */
+.grid{--col:calc((var(--max) - 11*var(--gap))/12);display:grid;grid-template-columns:[full-start] minmax(var(--gutter),1fr) [content-start] repeat(12,minmax(0,var(--col))) [content-end] minmax(var(--gutter),1fr) [full-end];column-gap:var(--gap)}
+.grid>*{grid-column:content}
+.full{grid-column:full}
+.section{position:relative;padding-block:var(--space-m)}
+.section--l{padding-block:var(--space-l)}
+.section--s{padding-block:var(--space-s)}
+.wrap{width:min(100% - 2*var(--gutter),var(--max));margin-inline:auto}
+
+/* mobile-first: wszystko w content, spady pełne */
+.bleed-right,.bleed-left{grid-column:full}
+
+@media (min-width:614px){
+  .bleed-right{grid-column:content-start / full-end}
+  .bleed-left{grid-column:full-start / content-end}
+}
+@media (min-width:819px){
+  .c-1-6{grid-column:content-start / span 6}
+  .c-1-5{grid-column:content-start / span 5}
+  .c-1-4{grid-column:content-start / span 4}
+  .c-2-7{grid-column:content-start 2 / span 6}
+  .bleed-right.from-7{grid-column:7 / full-end}
+  .bleed-left.to-6{grid-column:full-start / 8}
+}
+/* nazwane kolumny: content-start = linia 2, kolumna n zaczyna się na linii n+1 */

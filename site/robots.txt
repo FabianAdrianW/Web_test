@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fabianadrianw.github.io/Web_test/sitemap.xml

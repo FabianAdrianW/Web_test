@@ -1,0 +1,601 @@
+# copy — komplet tekstów (PL / UA / EN)
+
+Źródło: `design/copy.json` (generator strony czyta ten plik). Po humanizerze: bez „nie X, lecz Y”, bez wykrzykników, bez słów zakazanych. Cytaty opinii: oryginalne, krótkie fragmenty z Google (po polsku we wszystkich wersjach, z adnotacją).
+
+
+## PL
+- `lang`: pl
+- `locale`: pl_PL
+- `path`: 
+- `label`: PL
+- `name`: Polski
+- `meta_title`: Sprzątanie mieszkań i domów Oleśnica | Perfekcyjna Czystość
+- `meta_desc`: Sprzątamy mieszkania, domy, biura i mieszkania po remoncie w Oleśnicy i okolicy. Własny sprzęt, punktualnie, po polsku, ukraińsku i angielsku. Od 120 zł.
+- `skip`: Przejdź do treści
+- `nav.oferta`: Oferta
+- `nav.jak`: Jak to działa
+- `nav.onas`: O nas
+- `nav.opinie`: Opinie
+- `nav.faq`: Pytania
+- `nav.menu`: Menu
+- `nav.close`: Zamknij menu
+- `nav.lang`: Język strony
+- `cta_main`: Wyceń sprzątanie
+- `cta_call`: Zadzwoń
+- `hero.h1`: Sprzątanie mieszkań i domów w Oleśnicy
+- `hero.line`: Wracasz do domu, perfekcyjnie czystego.
+- `hero.lead`: Przyjeżdżamy punktualnie, z własnym odkurzaczem, mopami i środkami. Ty nic nie szykujesz.
+- `hero.price`: Mieszkanie od 120 zł
+- `hero.rating`: 5,0 w Google · 21 opinii
+- `proof[0].num`: 5,0
+- `proof[0].label`: ocena w Google
+- `proof[1].num`: 21
+- `proof[1].label`: opinii klientów
+- `proof[2].num`: 100+
+- `proof[2].label`: posprzątanych domów i mieszkań
+- `proof[3].num`: 3
+- `proof[3].label`: języki: polski, ukraiński, angielski
+- `offer.eyebrow`: Oferta i ceny
+- `offer.h2`: Co posprzątamy
+- `offer.lead`: Ceny „od” z naszego cennika. Dokładną cenę podajemy po metrażu i zakresie.
+- `offer.details`: Szczegóły
+- `offer.from`: od
+- `offer.choose`: Wyceń tę usługę
+- `offer.close`: Zamknij szczegóły
+- `offer.items.mieszkanie.name`: Sprzątanie mieszkania
+- `offer.items.mieszkanie.short`: Kurze, podłogi, kuchnia i łazienka. Raz albo regularnie.
+- `offer.items.mieszkanie.unit`: zł
+- `offer.items.mieszkanie.details[0]`: Odkurzanie i mycie podłóg we wszystkich pokojach
+- `offer.items.mieszkanie.details[1]`: Kurze na meblach, parapetach i listwach
+- `offer.items.mieszkanie.details[2]`: Kuchnia: blaty, fronty szafek, zlew, płyta
+- `offer.items.mieszkanie.details[3]`: Łazienka: prysznic lub wanna, umywalka, WC, lustra
+- `offer.items.mieszkanie.details[4]`: Wyniesienie śmieci
+- `offer.items.dom.name`: Sprzątanie domu
+- `offer.items.dom.short`: Cały dom: piętra, schody i kilka łazienek.
+- `offer.items.dom.unit`: zł
+- `offer.items.dom.details[0]`: Wszystkie pokoje, schody i korytarze
+- `offer.items.dom.details[1]`: Kilka łazienek i kuchnia
+- `offer.items.dom.details[2]`: Kurze także wysoko: szafy, karnisze
+- `offer.items.dom.details[3]`: Na co dzień, przed gośćmi albo przed świętami
+- `offer.items.remont.name`: Po remoncie
+- `offer.items.remont.short`: Pył, farba i taśmy z okien. Mieszkanie gotowe do wprowadzenia.
+- `offer.items.remont.unit`: zł/godz.
+- `offer.items.remont.details[0]`: Pył budowlany z każdej powierzchni
+- `offer.items.remont.details[1]`: Resztki farby, silikonu i kleju
+- `offer.items.remont.details[2]`: Okna z naklejkami i taśmą
+- `offer.items.remont.details[3]`: Szafki od środka, zanim wniesiesz rzeczy
+- `offer.items.remont.details[4]`: Czas pracy szacujemy po zdjęciach
+- `offer.items.biuro.name`: Biura
+- `offer.items.biuro.short`: Sprzątamy po godzinach, rano biuro jest gotowe.
+- `offer.items.biuro.unit`: zł
+- `offer.items.biuro.details[0]`: Biurka, podłogi, kuchnia i łazienka
+- `offer.items.biuro.details[1]`: Kosze i segregacja śmieci
+- `offer.items.biuro.details[2]`: Jednorazowo albo w stałe dni
+- `offer.items.biuro.details[3]`: Godziny dopasowane do pracy biura
+- `offer.items.okna.name`: Mycie okien
+- `offer.items.okna.short`: Szyby, ramy i parapety. Z obu stron, bez smug.
+- `offer.items.okna.unit`: cena po wiadomości
+- `offer.items.okna.details[0]`: Szyby z obu stron
+- `offer.items.okna.details[1]`: Ramy, uszczelki i parapety
+- `offer.items.okna.details[2]`: Drzwi balkonowe
+- `offer.items.okna.details[3]`: Cena zależy od liczby i wielkości okien
+- `offer.items.ogrod.name`: Ogród i podwórko
+- `offer.items.ogrod.short`: Taras, podjazd, liście i porządek wokół domu.
+- `offer.items.ogrod.unit`: zł
+- `offer.items.ogrod.details[0]`: Zamiatanie tarasu, podjazdu i ścieżek
+- `offer.items.ogrod.details[1]`: Grabienie liści
+- `offer.items.ogrod.details[2]`: Mycie mebli ogrodowych
+- `offer.items.ogrod.details[3]`: Porządek po sezonie
+- `process.eyebrow`: Jak to działa
+- `process.h2`: Cztery kroki do czystego domu
+- `process.steps[0].t`: Piszesz metraż i termin
+- `process.steps[0].d`: Telefonem, SMS-em, na Messengerze albo przez formularz.
+- `process.steps[1].t`: Potwierdzamy cenę i godzinę
+- `process.steps[1].d`: Cenę znasz, zanim zaczniemy pracę.
+- `process.steps[2].t`: Przyjeżdżamy z własnym sprzętem
+- `process.steps[2].d`: Odkurzacz, mopy i środki są nasze.
+- `process.steps[3].t`: Sprawdzasz efekt razem z nami
+- `process.steps[3].d`: Przed wyjściem przechodzimy z Tobą przez pokoje.
+- `about.eyebrow`: Kto przyjedzie
+- `about.h2`: Yuliia i jej ekipa
+- `about.lead`: Sprzątamy w Oleśnicy i okolicy. Klienci w opiniach piszą najczęściej o punktualności i dokładności, wielu zamawia ponownie.
+- `about.points[0].icon`: punktualnosc
+- `about.points[0].t`: Punktualnie
+- `about.points[0].d`: Przyjeżdżamy o umówionej godzinie.
+- `about.points[1].icon`: sprzet
+- `about.points[1].t`: Własny sprzęt
+- `about.points[1].d`: Przywozimy wszystko, czego potrzeba.
+- `about.points[2].icon`: jezyki
+- `about.points[2].t`: Trzy języki
+- `about.points[2].d`: Polski, ukraiński, angielski.
+- `reviews.eyebrow`: Opinie z Google
+- `reviews.h2`: Ocena 5,0 z 21 opinii
+- `reviews.items[0]`: Punktualnie, szybko i bardzo dokładnie. Mieszkanie po sprzątaniu wygląda wspaniale.
+- `reviews.items[1]`: Okna jeszcze nigdy nie były tak czyste, a piekarnik wygląda jak nowy.
+- `reviews.items[2]`: Posiadają własny sprzęt i środki do sprzątania, dzięki czemu wszystko przebiega sprawnie i bezproblemowo.
+- `reviews.src`: Opinia z Google, 5/5
+- `reviews.orig`: Cytat oryginalny
+- `reviews.more`: Zobacz opinie w Google
+- `faq.eyebrow`: Pytania
+- `faq.h2`: Pytania o sprzątanie
+- `faq.items[0].q`: Czy muszę mieć swoje środki i sprzęt?
+- `faq.items[0].a`: Nie. Przywozimy odkurzacz, mopy i środki czystości.
+- `faq.items[1].q`: Ile kosztuje sprzątanie mieszkania?
+- `faq.items[1].a`: Od 120 zł. Cena zależy od metrażu i zakresu, podajemy ją po Twojej wiadomości.
+- `faq.items[2].q`: Gdzie sprzątacie?
+- `faq.items[2].a`: W Oleśnicy i okolicy. Napisz, skąd jesteś, a potwierdzimy dojazd.
+- `faq.items[3].q`: W jakim języku mogę się dogadać?
+- `faq.items[3].a`: Po polsku, ukraińsku albo angielsku.
+- `faq.items[4].q`: Czy sprzątacie biura?
+- `faq.items[4].a`: Tak, od 100 zł. Możemy przyjechać po godzinach pracy biura.
+- `close.h2`: Wycena sprzątania w jednej wiadomości
+- `close.lead`: Napisz metraż i termin, odpiszemy z ceną. Możesz też zadzwonić.
+- `footer.tagline`: Wracasz do domu, perfekcyjnie czystego.
+- `footer.contact`: Kontakt
+- `footer.area`: Oleśnica i okolice
+- `footer.nav`: Na stronie
+- `footer.privacy`: Polityka prywatności
+- `footer.photos`: Zdjęcia: sceny ilustracyjne.
+- `footer.legal`: Perfekcyjna Czystość Yuliia Vulko · ul. Ignacego Paderewskiego 4c/5, 56-400 Oleśnica · NIP: [DO UZUPEŁNIENIA]
+- `sticky.order`: Wyceń
+- `sticky.call`: Zadzwoń
+- `form.title`: Wycena sprzątania | Perfekcyjna Czystość Oleśnica
+- `form.desc`: Wycena sprzątania mieszkania, domu, biura lub po remoncie w Oleśnicy. Cztery krótkie kroki, odpowiadamy z ceną.
+- `form.eyebrow`: Wycena
+- `form.h1`: Wycena sprzątania
+- `form.lead`: Cztery krótkie kroki. Odpiszemy z ceną i wolnym terminem.
+- `form.steps[0]`: Usługa
+- `form.steps[1]`: Miejsce
+- `form.steps[2]`: Termin
+- `form.steps[3]`: Kontakt
+- `form.step`: Krok
+- `form.of`: z
+- `form.next`: Dalej
+- `form.back`: Wstecz
+- `form.send`: Wyślij prośbę o wycenę
+- `form.sending`: Wysyłanie…
+- `form.service`: Co mamy posprzątać?
+- `form.area`: Metraż (m²)
+- `form.area_hint`: Wystarczy w przybliżeniu.
+- `form.rooms`: Liczba pokoi
+- `form.baths`: Liczba łazienek
+- `form.extras`: Dodatkowo
+- `form.extras_list.okna`: Mycie okien
+- `form.extras_list.piekarnik`: Piekarnik
+- `form.extras_list.lodowka`: Lodówka
+- `form.extras_list.balkon`: Balkon lub taras
+- `form.town`: Miejscowość i ulica
+- `form.town_hint`: Bez numeru mieszkania, wystarczy ulica.
+- `form.date`: Preferowany dzień
+- `form.time`: Pora dnia
+- `form.times.rano`: Rano (8–12)
+- `form.times.poludnie`: W południe (12–16)
+- `form.times.popoludnie`: Po południu (16–21)
+- `form.times.dowolnie`: Obojętnie
+- `form.notes`: Uwagi
+- `form.notes_hint`: Np. zwierzęta, kod do bramy, co jest najważniejsze.
+- `form.name`: Imię
+- `form.phone`: Telefon
+- `form.email`: E-mail (opcjonalnie)
+- `form.langpref`: Język kontaktu
+- `form.consent`: Zgadzam się na przetwarzanie moich danych w celu przygotowania wyceny. Szczegóły w
+- `form.consent_link`: polityce prywatności
+- `form.summary`: Podsumowanie
+- `form.estimate`: Orientacyjnie od
+- `form.estimate_note`: Dokładną cenę potwierdzimy w odpowiedzi.
+- `form.ok_title`: Dziękujemy, prośba wysłana
+- `form.ok_text`: Odpiszemy z ceną i terminem. Jeśli wolisz, zadzwoń: 577 313 847.
+- `form.build_title`: Formularz w budowie
+- `form.build_text`: Na tej wersji strony formularz jeszcze nie wysyła danych. Zadzwoń albo napisz SMS na 577 313 847.
+- `form.err_net`: Nie udało się wysłać. Twoje dane zostały w formularzu, spróbuj ponownie albo zadzwoń: 577 313 847.
+- `form.err.required`: To pole jest wymagane.
+- `form.err.service`: Wybierz usługę.
+- `form.err.area`: Podaj metraż od 10 do 1000 m².
+- `form.err.phone`: Podaj numer telefonu, np. 577 313 847.
+- `form.err.email`: Sprawdź adres e-mail.
+- `form.err.consent`: Zaznacz zgodę, żebyśmy mogli odpisać.
+- `form.err.date`: Wybierz dzień od jutra.
+- `privacy.title`: Polityka prywatności | Perfekcyjna Czystość
+- `privacy.h1`: Polityka prywatności
+- `notfound.title`: Nie ma takiej strony | Perfekcyjna Czystość
+- `notfound.h1`: Nie ma takiej strony
+- `notfound.lead`: Adres mógł się zmienić. Wróć na stronę główną albo wyceń sprzątanie.
+- `notfound.home`: Wróć na stronę główną
+
+## UK
+- `lang`: uk
+- `locale`: uk_UA
+- `path`: ua/
+- `label`: UA
+- `name`: Українська
+- `meta_title`: Прибирання квартир і будинків в Олесниці | Perfekcyjna Czystość
+- `meta_desc`: Прибираємо квартири, будинки, офіси та після ремонту в Олесниці й околицях. Власне обладнання, вчасно, польською, українською та англійською. Від 120 зл.
+- `skip`: Перейти до змісту
+- `nav.oferta`: Послуги
+- `nav.jak`: Як це працює
+- `nav.onas`: Про нас
+- `nav.opinie`: Відгуки
+- `nav.faq`: Питання
+- `nav.menu`: Меню
+- `nav.close`: Закрити меню
+- `nav.lang`: Мова сторінки
+- `cta_main`: Розрахувати вартість
+- `cta_call`: Зателефонувати
+- `hero.h1`: Прибирання квартир і будинків в Олесниці
+- `hero.line`: Повертаєшся в ідеально чистий дім.
+- `hero.lead`: Приїжджаємо вчасно, з власним пилососом, мопами та засобами. Тобі нічого не треба готувати.
+- `hero.price`: Квартира від 120 зл
+- `hero.rating`: 5,0 у Google · 21 відгук
+- `proof[0].num`: 5,0
+- `proof[0].label`: оцінка в Google
+- `proof[1].num`: 21
+- `proof[1].label`: відгук клієнтів
+- `proof[2].num`: 100+
+- `proof[2].label`: прибраних будинків і квартир
+- `proof[3].num`: 3
+- `proof[3].label`: мови: польська, українська, англійська
+- `offer.eyebrow`: Послуги та ціни
+- `offer.h2`: Що ми приберемо
+- `offer.lead`: Ціни «від» з нашого прайсу. Точну ціну називаємо після площі та обсягу робіт.
+- `offer.details`: Детальніше
+- `offer.from`: від
+- `offer.choose`: Розрахувати цю послугу
+- `offer.close`: Закрити
+- `offer.items.mieszkanie.name`: Прибирання квартири
+- `offer.items.mieszkanie.short`: Пил, підлога, кухня і ванна. Разово або регулярно.
+- `offer.items.mieszkanie.unit`: зл
+- `offer.items.mieszkanie.details[0]`: Пилосос і миття підлоги в усіх кімнатах
+- `offer.items.mieszkanie.details[1]`: Пил на меблях, підвіконнях і плінтусах
+- `offer.items.mieszkanie.details[2]`: Кухня: стільниці, фасади, мийка, плита
+- `offer.items.mieszkanie.details[3]`: Ванна: душ або ванна, умивальник, унітаз, дзеркала
+- `offer.items.mieszkanie.details[4]`: Винесення сміття
+- `offer.items.dom.name`: Прибирання будинку
+- `offer.items.dom.short`: Увесь будинок: поверхи, сходи та кілька ванних.
+- `offer.items.dom.unit`: зл
+- `offer.items.dom.details[0]`: Усі кімнати, сходи й коридори
+- `offer.items.dom.details[1]`: Кілька ванних кімнат і кухня
+- `offer.items.dom.details[2]`: Пил і вгорі: шафи, карнизи
+- `offer.items.dom.details[3]`: Щоденно, перед гостями або перед святами
+- `offer.items.remont.name`: Після ремонту
+- `offer.items.remont.short`: Пил, фарба і скотч на вікнах. Квартира готова до заселення.
+- `offer.items.remont.unit`: зл/год
+- `offer.items.remont.details[0]`: Будівельний пил з усіх поверхонь
+- `offer.items.remont.details[1]`: Залишки фарби, силікону та клею
+- `offer.items.remont.details[2]`: Вікна з наклейками й скотчем
+- `offer.items.remont.details[3]`: Шафи всередині, перш ніж заносити речі
+- `offer.items.remont.details[4]`: Час роботи оцінюємо за фото
+- `offer.items.biuro.name`: Офіси
+- `offer.items.biuro.short`: Прибираємо після робочого дня, зранку офіс готовий.
+- `offer.items.biuro.unit`: зл
+- `offer.items.biuro.details[0]`: Столи, підлога, кухня і туалет
+- `offer.items.biuro.details[1]`: Кошики та сортування сміття
+- `offer.items.biuro.details[2]`: Разово або в постійні дні
+- `offer.items.biuro.details[3]`: Години під графік офісу
+- `offer.items.okna.name`: Миття вікон
+- `offer.items.okna.short`: Скло, рами й підвіконня. З обох боків, без розводів.
+- `offer.items.okna.unit`: ціна після повідомлення
+- `offer.items.okna.details[0]`: Скло з обох боків
+- `offer.items.okna.details[1]`: Рами, ущільнювачі та підвіконня
+- `offer.items.okna.details[2]`: Балконні двері
+- `offer.items.okna.details[3]`: Ціна залежить від кількості й розміру вікон
+- `offer.items.ogrod.name`: Сад і подвір'я
+- `offer.items.ogrod.short`: Тераса, під'їзд, листя й порядок навколо будинку.
+- `offer.items.ogrod.unit`: зл
+- `offer.items.ogrod.details[0]`: Підмітання тераси, під'їзду й доріжок
+- `offer.items.ogrod.details[1]`: Згрібання листя
+- `offer.items.ogrod.details[2]`: Миття садових меблів
+- `offer.items.ogrod.details[3]`: Порядок після сезону
+- `process.eyebrow`: Як це працює
+- `process.h2`: Чотири кроки до чистого дому
+- `process.steps[0].t`: Пишеш площу й дату
+- `process.steps[0].d`: Телефоном, SMS, у Messenger або через форму.
+- `process.steps[1].t`: Підтверджуємо ціну й годину
+- `process.steps[1].d`: Ціну знаєш ще до початку роботи.
+- `process.steps[2].t`: Приїжджаємо з власним обладнанням
+- `process.steps[2].d`: Пилосос, мопи й засоби наші.
+- `process.steps[3].t`: Перевіряєш результат разом з нами
+- `process.steps[3].d`: Перед виходом проходимо з тобою кімнатами.
+- `about.eyebrow`: Хто приїде
+- `about.h2`: Юлія та її команда
+- `about.lead`: Прибираємо в Олесниці й околицях. У відгуках клієнти найчастіше пишуть про пунктуальність і ретельність, багато хто замовляє знову.
+- `about.points[0].icon`: punktualnosc
+- `about.points[0].t`: Вчасно
+- `about.points[0].d`: Приїжджаємо в домовлену годину.
+- `about.points[1].icon`: sprzet
+- `about.points[1].t`: Власне обладнання
+- `about.points[1].d`: Привозимо все необхідне.
+- `about.points[2].icon`: jezyki
+- `about.points[2].t`: Три мови
+- `about.points[2].d`: Польська, українська, англійська.
+- `reviews.eyebrow`: Відгуки з Google
+- `reviews.h2`: Оцінка 5,0 з 21 відгуку
+- `reviews.items[0]`: Punktualnie, szybko i bardzo dokładnie. Mieszkanie po sprzątaniu wygląda wspaniale.
+- `reviews.items[1]`: Okna jeszcze nigdy nie były tak czyste, a piekarnik wygląda jak nowy.
+- `reviews.items[2]`: Posiadają własny sprzęt i środki do sprzątania, dzięki czemu wszystko przebiega sprawnie i bezproblemowo.
+- `reviews.src`: Відгук з Google, 5/5
+- `reviews.orig`: Оригінал польською
+- `reviews.more`: Переглянути відгуки в Google
+- `faq.eyebrow`: Питання
+- `faq.h2`: Питання про прибирання
+- `faq.items[0].q`: Чи потрібні мої засоби та обладнання?
+- `faq.items[0].a`: Ні. Ми привозимо пилосос, мопи й засоби для прибирання.
+- `faq.items[1].q`: Скільки коштує прибирання квартири?
+- `faq.items[1].a`: Від 120 зл. Ціна залежить від площі та обсягу робіт, називаємо її після твого повідомлення.
+- `faq.items[2].q`: Де ви прибираєте?
+- `faq.items[2].a`: В Олесниці й околицях. Напиши, звідки ти, і ми підтвердимо доїзд.
+- `faq.items[3].q`: Якою мовою можна домовитися?
+- `faq.items[3].a`: Польською, українською або англійською.
+- `faq.items[4].q`: Чи прибираєте ви офіси?
+- `faq.items[4].a`: Так, від 100 зл. Можемо приїхати після робочого дня.
+- `close.h2`: Розрахунок вартості одним повідомленням
+- `close.lead`: Напиши площу й дату, ми відповімо з ціною. Можна також зателефонувати.
+- `footer.tagline`: Повертаєшся в ідеально чистий дім.
+- `footer.contact`: Контакт
+- `footer.area`: Олесниця та околиці
+- `footer.nav`: На сторінці
+- `footer.privacy`: Політика конфіденційності
+- `footer.photos`: Фото: ілюстративні сцени.
+- `footer.legal`: Perfekcyjna Czystość Yuliia Vulko · ul. Ignacego Paderewskiego 4c/5, 56-400 Oleśnica · NIP: [DO UZUPEŁNIENIA]
+- `sticky.order`: Ціна
+- `sticky.call`: Дзвінок
+- `form.title`: Розрахунок вартості прибирання | Perfekcyjna Czystość
+- `form.desc`: Розрахунок вартості прибирання квартири, будинку, офісу або після ремонту в Олесниці. Чотири короткі кроки.
+- `form.eyebrow`: Розрахунок
+- `form.h1`: Розрахунок вартості прибирання
+- `form.lead`: Чотири короткі кроки. Ми відповімо з ціною та вільною датою.
+- `form.steps[0]`: Послуга
+- `form.steps[1]`: Місце
+- `form.steps[2]`: Дата
+- `form.steps[3]`: Контакт
+- `form.step`: Крок
+- `form.of`: з
+- `form.next`: Далі
+- `form.back`: Назад
+- `form.send`: Надіслати запит
+- `form.sending`: Надсилання…
+- `form.service`: Що потрібно прибрати?
+- `form.area`: Площа (м²)
+- `form.area_hint`: Достатньо приблизно.
+- `form.rooms`: Кількість кімнат
+- `form.baths`: Кількість ванних
+- `form.extras`: Додатково
+- `form.extras_list.okna`: Миття вікон
+- `form.extras_list.piekarnik`: Духовка
+- `form.extras_list.lodowka`: Холодильник
+- `form.extras_list.balkon`: Балкон або тераса
+- `form.town`: Місто й вулиця
+- `form.town_hint`: Без номера квартири, достатньо вулиці.
+- `form.date`: Бажаний день
+- `form.time`: Час дня
+- `form.times.rano`: Зранку (8–12)
+- `form.times.poludnie`: Вдень (12–16)
+- `form.times.popoludnie`: Після обіду (16–21)
+- `form.times.dowolnie`: Будь-коли
+- `form.notes`: Примітки
+- `form.notes_hint`: Напр. тварини, код від воріт, що найважливіше.
+- `form.name`: Ім'я
+- `form.phone`: Телефон
+- `form.email`: E-mail (необов'язково)
+- `form.langpref`: Мова зв'язку
+- `form.consent`: Погоджуюся на обробку моїх даних для підготовки розрахунку. Деталі в
+- `form.consent_link`: політиці конфіденційності
+- `form.summary`: Підсумок
+- `form.estimate`: Орієнтовно від
+- `form.estimate_note`: Точну ціну підтвердимо у відповіді.
+- `form.ok_title`: Дякуємо, запит надіслано
+- `form.ok_text`: Ми відповімо з ціною та датою. Або зателефонуй: 577 313 847.
+- `form.build_title`: Форма в розробці
+- `form.build_text`: У цій версії сторінки форма ще не надсилає дані. Зателефонуй або напиши SMS на 577 313 847.
+- `form.err_net`: Не вдалося надіслати. Дані залишилися у формі, спробуй ще раз або зателефонуй: 577 313 847.
+- `form.err.required`: Це поле обов'язкове.
+- `form.err.service`: Обери послугу.
+- `form.err.area`: Вкажи площу від 10 до 1000 м².
+- `form.err.phone`: Вкажи номер телефону, напр. 577 313 847.
+- `form.err.email`: Перевір адресу e-mail.
+- `form.err.consent`: Познач згоду, щоб ми могли відповісти.
+- `form.err.date`: Обери день, починаючи із завтра.
+- `privacy.title`: Політика конфіденційності | Perfekcyjna Czystość
+- `privacy.h1`: Політика конфіденційності
+- `notfound.title`: Сторінку не знайдено | Perfekcyjna Czystość
+- `notfound.h1`: Сторінку не знайдено
+- `notfound.lead`: Адреса могла змінитися. Повернись на головну або розрахуй вартість прибирання.
+- `notfound.home`: На головну
+
+## EN
+- `lang`: en
+- `locale`: en_GB
+- `path`: en/
+- `label`: EN
+- `name`: English
+- `meta_title`: House and flat cleaning in Oleśnica | Perfekcyjna Czystość
+- `meta_desc`: We clean flats, houses, offices and homes after renovation in Oleśnica and nearby. Our own equipment, on time, in Polish, Ukrainian and English. From 120 PLN.
+- `skip`: Skip to content
+- `nav.oferta`: Services
+- `nav.jak`: How it works
+- `nav.onas`: About
+- `nav.opinie`: Reviews
+- `nav.faq`: Questions
+- `nav.menu`: Menu
+- `nav.close`: Close menu
+- `nav.lang`: Page language
+- `cta_main`: Get a cleaning quote
+- `cta_call`: Call us
+- `hero.h1`: Flat and house cleaning in Oleśnica
+- `hero.line`: Come home to a perfectly clean place.
+- `hero.lead`: We arrive on time with our own vacuum, mops and cleaning products. You don't need to prepare anything.
+- `hero.price`: Flats from 120 PLN
+- `hero.rating`: 5.0 on Google · 21 reviews
+- `proof[0].num`: 5.0
+- `proof[0].label`: Google rating
+- `proof[1].num`: 21
+- `proof[1].label`: customer reviews
+- `proof[2].num`: 100+
+- `proof[2].label`: homes and flats cleaned
+- `proof[3].num`: 3
+- `proof[3].label`: languages: Polish, Ukrainian, English
+- `offer.eyebrow`: Services and prices
+- `offer.h2`: What we clean
+- `offer.lead`: “From” prices come from our price list. We give the exact price once we know the size and scope.
+- `offer.details`: Details
+- `offer.from`: from
+- `offer.choose`: Get a quote for this
+- `offer.close`: Close details
+- `offer.items.mieszkanie.name`: Flat cleaning
+- `offer.items.mieszkanie.short`: Dusting, floors, kitchen and bathroom. One-off or regular.
+- `offer.items.mieszkanie.unit`: PLN
+- `offer.items.mieszkanie.details[0]`: Vacuuming and mopping in every room
+- `offer.items.mieszkanie.details[1]`: Dusting furniture, windowsills and skirting
+- `offer.items.mieszkanie.details[2]`: Kitchen: worktops, cabinet fronts, sink, hob
+- `offer.items.mieszkanie.details[3]`: Bathroom: shower or bath, basin, toilet, mirrors
+- `offer.items.mieszkanie.details[4]`: Taking out the rubbish
+- `offer.items.dom.name`: House cleaning
+- `offer.items.dom.short`: The whole house: floors, stairs and several bathrooms.
+- `offer.items.dom.unit`: PLN
+- `offer.items.dom.details[0]`: All rooms, stairs and hallways
+- `offer.items.dom.details[1]`: Several bathrooms and the kitchen
+- `offer.items.dom.details[2]`: High dusting: wardrobes, curtain rails
+- `offer.items.dom.details[3]`: Regular, before guests or before the holidays
+- `offer.items.remont.name`: After renovation
+- `offer.items.remont.short`: Dust, paint and tape on the windows. Ready to move in.
+- `offer.items.remont.unit`: PLN/h
+- `offer.items.remont.details[0]`: Building dust off every surface
+- `offer.items.remont.details[1]`: Paint, silicone and glue residue
+- `offer.items.remont.details[2]`: Windows with stickers and tape
+- `offer.items.remont.details[3]`: Cupboards inside before you move your things in
+- `offer.items.remont.details[4]`: We estimate the hours from photos
+- `offer.items.biuro.name`: Offices
+- `offer.items.biuro.short`: We clean after hours, so the office is ready in the morning.
+- `offer.items.biuro.unit`: PLN
+- `offer.items.biuro.details[0]`: Desks, floors, kitchen and toilet
+- `offer.items.biuro.details[1]`: Bins and waste sorting
+- `offer.items.biuro.details[2]`: One-off or on fixed days
+- `offer.items.biuro.details[3]`: Hours that fit the office
+- `offer.items.okna.name`: Window cleaning
+- `offer.items.okna.short`: Glass, frames and sills. Both sides, no streaks.
+- `offer.items.okna.unit`: price on request
+- `offer.items.okna.details[0]`: Glass on both sides
+- `offer.items.okna.details[1]`: Frames, seals and sills
+- `offer.items.okna.details[2]`: Balcony doors
+- `offer.items.okna.details[3]`: The price depends on the number and size of windows
+- `offer.items.ogrod.name`: Garden and yard
+- `offer.items.ogrod.short`: Terrace, driveway, leaves and tidying around the house.
+- `offer.items.ogrod.unit`: PLN
+- `offer.items.ogrod.details[0]`: Sweeping the terrace, driveway and paths
+- `offer.items.ogrod.details[1]`: Raking leaves
+- `offer.items.ogrod.details[2]`: Washing garden furniture
+- `offer.items.ogrod.details[3]`: End-of-season tidy-up
+- `process.eyebrow`: How it works
+- `process.h2`: Four steps to a clean home
+- `process.steps[0].t`: Send us the size and a date
+- `process.steps[0].d`: By phone, text, Messenger or the form.
+- `process.steps[1].t`: We confirm the price and time
+- `process.steps[1].d`: You know the price before we start.
+- `process.steps[2].t`: We bring our own equipment
+- `process.steps[2].d`: Vacuum, mops and products are ours.
+- `process.steps[3].t`: You check the result with us
+- `process.steps[3].d`: We walk through the rooms with you before we leave.
+- `about.eyebrow`: Who comes over
+- `about.h2`: Yuliia and her team
+- `about.lead`: We clean in Oleśnica and nearby. In reviews, customers mostly mention punctuality and attention to detail, and many book again.
+- `about.points[0].icon`: punktualnosc
+- `about.points[0].t`: On time
+- `about.points[0].d`: We arrive at the agreed hour.
+- `about.points[1].icon`: sprzet
+- `about.points[1].t`: Own equipment
+- `about.points[1].d`: We bring everything we need.
+- `about.points[2].icon`: jezyki
+- `about.points[2].t`: Three languages
+- `about.points[2].d`: Polish, Ukrainian, English.
+- `reviews.eyebrow`: Google reviews
+- `reviews.h2`: Rated 5.0 from 21 reviews
+- `reviews.items[0]`: Punktualnie, szybko i bardzo dokładnie. Mieszkanie po sprzątaniu wygląda wspaniale.
+- `reviews.items[1]`: Okna jeszcze nigdy nie były tak czyste, a piekarnik wygląda jak nowy.
+- `reviews.items[2]`: Posiadają własny sprzęt i środki do sprzątania, dzięki czemu wszystko przebiega sprawnie i bezproblemowo.
+- `reviews.src`: Google review, 5/5
+- `reviews.orig`: Original in Polish
+- `reviews.more`: See the reviews on Google
+- `faq.eyebrow`: Questions
+- `faq.h2`: Questions about cleaning
+- `faq.items[0].q`: Do I need my own products and equipment?
+- `faq.items[0].a`: No. We bring a vacuum, mops and cleaning products.
+- `faq.items[1].q`: How much does flat cleaning cost?
+- `faq.items[1].a`: From 120 PLN. The price depends on the size and scope; we send it after your message.
+- `faq.items[2].q`: Where do you clean?
+- `faq.items[2].a`: In Oleśnica and nearby. Tell us where you live and we'll confirm.
+- `faq.items[3].q`: Which languages do you speak?
+- `faq.items[3].a`: Polish, Ukrainian and English.
+- `faq.items[4].q`: Do you clean offices?
+- `faq.items[4].a`: Yes, from 100 PLN. We can come after office hours.
+- `close.h2`: A cleaning quote in one message
+- `close.lead`: Send us the size and a date and we'll reply with a price. You can also call.
+- `footer.tagline`: Come home to a perfectly clean place.
+- `footer.contact`: Contact
+- `footer.area`: Oleśnica and nearby
+- `footer.nav`: On this page
+- `footer.privacy`: Privacy policy
+- `footer.photos`: Photos: illustrative scenes.
+- `footer.legal`: Perfekcyjna Czystość Yuliia Vulko · ul. Ignacego Paderewskiego 4c/5, 56-400 Oleśnica · NIP: [DO UZUPEŁNIENIA]
+- `sticky.order`: Quote
+- `sticky.call`: Call
+- `form.title`: Cleaning quote | Perfekcyjna Czystość Oleśnica
+- `form.desc`: Get a quote for cleaning a flat, house, office or home after renovation in Oleśnica. Four short steps.
+- `form.eyebrow`: Quote
+- `form.h1`: Cleaning quote
+- `form.lead`: Four short steps. We'll reply with a price and a free date.
+- `form.steps[0]`: Service
+- `form.steps[1]`: Place
+- `form.steps[2]`: Date
+- `form.steps[3]`: Contact
+- `form.step`: Step
+- `form.of`: of
+- `form.next`: Next
+- `form.back`: Back
+- `form.send`: Send quote request
+- `form.sending`: Sending…
+- `form.service`: What should we clean?
+- `form.area`: Size (m²)
+- `form.area_hint`: A rough figure is fine.
+- `form.rooms`: Rooms
+- `form.baths`: Bathrooms
+- `form.extras`: Extras
+- `form.extras_list.okna`: Windows
+- `form.extras_list.piekarnik`: Oven
+- `form.extras_list.lodowka`: Fridge
+- `form.extras_list.balkon`: Balcony or terrace
+- `form.town`: Town and street
+- `form.town_hint`: No flat number needed, the street is enough.
+- `form.date`: Preferred day
+- `form.time`: Time of day
+- `form.times.rano`: Morning (8–12)
+- `form.times.poludnie`: Midday (12–16)
+- `form.times.popoludnie`: Afternoon (16–21)
+- `form.times.dowolnie`: Any time
+- `form.notes`: Notes
+- `form.notes_hint`: E.g. pets, gate code, what matters most.
+- `form.name`: First name
+- `form.phone`: Phone
+- `form.email`: Email (optional)
+- `form.langpref`: Contact language
+- `form.consent`: I agree to my data being processed to prepare a quote. Details in the
+- `form.consent_link`: privacy policy
+- `form.summary`: Summary
+- `form.estimate`: Roughly from
+- `form.estimate_note`: We'll confirm the exact price in our reply.
+- `form.ok_title`: Thank you, request sent
+- `form.ok_text`: We'll reply with a price and a date. Or call: 577 313 847.
+- `form.build_title`: Form under construction
+- `form.build_text`: On this version of the site the form doesn't send data yet. Call or text 577 313 847.
+- `form.err_net`: Sending failed. Your answers are still in the form; try again or call 577 313 847.
+- `form.err.required`: This field is required.
+- `form.err.service`: Choose a service.
+- `form.err.area`: Enter a size from 10 to 1000 m².
+- `form.err.phone`: Enter a phone number, e.g. 577 313 847.
+- `form.err.email`: Check the email address.
+- `form.err.consent`: Tick the consent so we can reply.
+- `form.err.date`: Pick a day from tomorrow on.
+- `privacy.title`: Privacy policy | Perfekcyjna Czystość
+- `privacy.h1`: Privacy policy
+- `notfound.title`: Page not found | Perfekcyjna Czystość
+- `notfound.h1`: Page not found
+- `notfound.lead`: The address may have changed. Go back to the home page or get a cleaning quote.
+- `notfound.home`: Back to the home page

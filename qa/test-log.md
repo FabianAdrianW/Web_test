@@ -20,3 +20,13 @@
 - Zacięło się: długi skrypt JS z pętlą pobierania przekroczył 45 s limitu CDP i zawiesił się na menu → robić pętlę w browser_batch z prawdziwymi kliknięciami. Po wpisaniu długiego promptu pole się rozrasta i kliknięcie w ustawienia trafia w kafelek → po wpisaniu zawsze Enter, nie klik. Pobrane pliki mają nazwy z opisu Flow → mapowanie po kolejności mtime.
 - Czas: ~20 min (generowanie ~2 min dla 30 obrazów).
 - Do poprawy w instrukcji: dopisać te koordynaty/kroki, krótszy stały blok promptu (~400 znaków) wystarcza na spójność.
+
+## Etap 4 — 2026-12-10
+- Zadziałało: copy w JSON → generator 3 języków; Playwright zrzuty 1440/375 ze stanami.
+- Zacięło się: v1 zbudowana wg briefu etapu 4 (reveal, kafelki, 4 stany navbara) → Fabian: „wygląda jak szablon”. Brief etapu 4 kłóci się z generator-wizytowek (zakaz reveal, stała wysokość navbara, obiekty zamiast kart, kształtne przejścia). IntersectionObserver nie widzi elementu z clip-path inset(100%) → zasłonę trzeba dawać na dziecko.
+- Do poprawy w instrukcji: etap 4 musi od razu uruchomić silnik oryginalności (ziarna, 3 kombinacje, łamanie schematów 5.1–5.10) i usunąć z briefu reveal sekcji / zmienny navbar; pytanie o kombinację opisać prostym językiem z miniaturą (Fabian: „nic z tego nie rozumiem”).
+- Czas: ~60 min (w tym przebudowa).
+
+## Etap 5 — 2026-12-10
+- Zadziałało: statyczny HTML/CSS/JS, fonty self-hosted z cyrylicą, AVIF/WebP srcset, JSON-LD, sitemap z hreflang, `_headers`/`_redirects` pod Cloudflare, workflow GitHub Pages.
+- Zacięło się: body overflow przez element na `offset-path` (ściereczka) i obróconą taśmę → `html{overflow-x:clip}` + wrapper z `overflow:clip`; `[hidden]` nadpisywany przez `.btn{display}` → globalne `[hidden]{display:none!important}`; nagłówek UA (cyrylica w Literata szersza) łamał słowo → osobny rozmiar dla `lang=uk`.

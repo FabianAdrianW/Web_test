@@ -1,0 +1,4 @@
+/zamowienie /zamow.html 301
+/wycena /zamow.html 301
+/ua/zamowienie /ua/zamow.html 301
+/uk/* /ua/:splat 301
